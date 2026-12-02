@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="夕晓隐私政策：纯单机应用，无账号、无联网、数据不出设备。">
+<title>夕晓 · 隐私政策</title>
+<!--
+  上架用法：把本文件原样部署到任意静态托管（GitHub Pages / 对象存储 / 自有站点），
+  将得到的 HTTPS 地址填入应用商店的「隐私政策 URL」字段。本页无外部依赖，可直接本地打开预览。
+  开发者与联系方式已在页面中写明，部署前请核对邮箱与 QQ 是否长期可用。
+-->
+<style>
+  :root {
+    --bg: #141b2e;
+    --surface: #1e2740;
+    --text: #f2e9d8;
+    --muted: #8fb6c9;
+    --accent: #c8a96a;
+    --line: rgba(143, 182, 201, 0.22);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+    line-height: 1.8;
+    font-size: 16px;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 40px 20px 80px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 28px; }
+  h1 { font-size: 30px; margin: 0 0 12px; color: var(--accent); letter-spacing: 1px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 2px 0; }
+  .lead {
+    background: var(--surface);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 24px 0 32px;
+  }
+  h2 { font-size: 20px; color: var(--accent); margin: 36px 0 12px; }
+  p { margin: 10px 0; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 15px; }
+  th, td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+  th { background: var(--surface); color: var(--accent); font-weight: 600; }
+  code { color: var(--accent); font-size: 0.94em; word-break: break-all; }
+  .note { color: var(--muted); font-size: 14px; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  @media (max-width: 600px) {
+    .wrap { padding: 24px 16px 60px; }
+    h1 { font-size: 24px; }
+    table { font-size: 14px; }
+    th, td { padding: 8px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>夕晓 · 隐私政策</h1>
+  <p class="meta">生效日期：2026 年 12 月 1 日</p>
+  <p class="meta">适用版本：v1.3.4（versionCode 35）及以上</p>
+  <p class="meta">适用产品：Android 应用「夕晓」，包名 <code>com.xixiao.sleepsound</code></p>
+  <p class="meta">开发者：个人开发者 Ye Jianxiang</p>
+</header>
+
+<p>夕晓（以下简称"本应用"）由个人开发者 Ye Jianxiang 开发。我们深知个人信息安全的重要性。本隐私政策说明本应用如何处理你的信息。</p>
+
+<div class="lead">
+  <strong>一句话说明：</strong>夕晓是纯单机应用。没有账号、没有服务器、不申请联网权限。你的睡眠数据只保存在你自己的手机里，我们无法看到，也不会上传。
+</div>
+
+<h2>1. 我们收集与共享的数据</h2>
+<table>
+  <tr><th>项目</th><th>结论</th></tr>
+  <tr><td>姓名、手机号、邮箱、生日等个人信息</td><td><strong>不收集</strong></td></tr>
+  <tr><td>账号与登录凭据</td><td><strong>不提供账号体系</strong></td></tr>
+  <tr><td>精确位置、通讯录、相册、通话记录</td><td><strong>不收集、不访问</strong></td></tr>
+  <tr><td>设备标识符、广告 ID</td><td><strong>不收集、不使用</strong></td></tr>
+  <tr><td>使用行为与统计分析</td><td><strong>不统计、不上报</strong></td></tr>
+  <tr><td>崩溃报告与诊断日志</td><td><strong>不上传</strong></td></tr>
+  <tr><td>与第三方共享数据</td><td><strong>无</strong></td></tr>
+  <tr><td>服务器与云端存储</td><td><strong>无</strong></td></tr>
+  <tr><td>联网权限</td><td><strong>未申请 <code>INTERNET</code> 与 <code>ACCESS_NETWORK_STATE</code></strong></td></tr>
+</table>
+<p>夕晓不包含广告 SDK、统计分析 SDK、崩溃上报 SDK 或任何需要联网的组件。应用无法主动发起网络请求。</p>
+
+<h2>2. 保存在你设备上的数据</h2>
+<p>所有数据均存储在本机应用私有目录（Room/SQLite 数据库与系统偏好设置），只有本应用可以读取：</p>
+<ul>
+  <li><strong>闹钟</strong>：时间、重复日、标签、渐响曲线与音量、贪睡设置，以及闹钟触发与完成日志。</li>
+  <li><strong>睡眠记录</strong>：入睡与醒来时间、时长、结束方式、置信度、备注。</li>
+  <li><strong>睡眠事件</strong>：鼾声候选、环境噪声等离散事件的时间、类型、时长与置信度。</li>
+  <li><strong>睡眠目标与偏好</strong>：目标时长、目标起床时间、各项界面设置。</li>
+</ul>
+<p><strong>我们不保存任何录音文件。</strong>麦克风仅用于计算声音能量变化，结果以离散事件形式落库，原始音频在内存中处理后即丢弃。</p>
+
+<h2>3. 麦克风权限的使用方式</h2>
+<ul>
+  <li>仅在用户<strong>主动点击「开始记录睡眠」</strong>后，前台服务才会访问麦克风。</li>
+  <li>读取的是短时音量能量，用于粗略推断鼾声/环境声事件，不做语音识别、不监听对话内容。</li>
+  <li>音频不录制、不落盘、不上传。</li>
+  <li>用户可以随时在「系统设置 → 应用 → 夕晓 → 权限」中撤销麦克风权限；撤销后手动计时记录仍可使用。</li>
+</ul>
+
+<h2>4. 权限清单与用途</h2>
+<table>
+  <tr><th>权限</th><th>用途</th><th>是否涉及数据外传</th></tr>
+  <tr><td><code>RECORD_AUDIO</code></td><td>睡眠记录期间计算声音能量事件</td><td>否</td></tr>
+  <tr><td><code>POST_NOTIFICATIONS</code></td><td>显示播放、渐醒、记录状态通知</td><td>否</td></tr>
+  <tr><td><code>FOREGROUND_SERVICE</code> 及媒体播放/麦克风类型</td><td>播放声音与记录睡眠时保持服务运行</td><td>否</td></tr>
+  <tr><td><code>SCHEDULE_EXACT_ALARM</code>、<code>USE_EXACT_ALARM</code></td><td>闹钟准时触发与贪睡</td><td>否</td></tr>
+  <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>设备重启后恢复已设置的闹钟</td><td>否</td></tr>
+  <tr><td><code>WAKE_LOCK</code></td><td>渐醒期间保持音频连续播放</td><td>否</td></tr>
+  <tr><td><code>VIBRATE</code></td><td>闹钟到点振动提醒</td><td>否</td></tr>
+  <tr><td><code>USE_FULL_SCREEN_INTENT</code></td><td>闹钟到点全屏提醒</td><td>否</td></tr>
+  <tr><td><code>INTERNET</code>、<code>ACCESS_NETWORK_STATE</code></td><td><strong>已显式移除</strong></td><td>不适用</td></tr>
+</table>
+<p>上述权限均只用于本机功能，应用不会借助这些权限收集或传输个人信息。安装包中还会出现 AndroidX 自动生成的 <code>com.xixiao.sleepsound.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>，它仅用于限制本机动态广播接收器的导出范围，不涉及任何数据访问。</p>
+
+<h2>5. 系统备份与换机迁移</h2>
+<ul>
+  <li><strong>云备份已关闭</strong>：应用的自动备份规则显式排除了数据库与偏好设置，睡眠数据不会因系统自动备份被上传到 Google Drive 等云端。</li>
+  <li><strong>换机点对点迁移</strong>：Android 系统在换机流程中可能通过本机之间的直接传输把应用数据带到新手机，此行为由用户的系统设置与换机流程决定，不经过我们的服务器。</li>
+  <li><strong>手动导出/导入</strong>：用户可在「报告」页点击「导出数据」，将全部记录打包为 JSON，通过系统分享面板自行决定发送给谁；「导入数据」只读取用户亲自选择的文件。这些操作必须由用户主动触发，应用不会自动执行。</li>
+</ul>
+
+<h2>6. 数据保留与删除</h2>
+<ul>
+  <li>我们没有任何服务器端副本，因此不存在「云端数据删除」流程。</li>
+  <li>数据在本机无限期保留，直到用户主动删除或卸载应用。</li>
+  <li>删除方式：「系统设置 → 应用 → 夕晓 → 存储 → 清除数据」，或直接卸载应用。清除数据会删除全部闹钟、睡眠记录与偏好设置且不可恢复；如需保留，请先使用「导出数据」备份。</li>
+  <li>用户无需联系我们即可完成删除，我们也没有能力恢复或导出用户设备上的数据。</li>
+</ul>
+
+<h2>7. 第三方组件与音频素材</h2>
+<ul>
+  <li>应用使用的开源组件包括 Jetpack Compose、AndroidX Media3（ExoPlayer）、Room、Kotlin 协程等，全部在本机运行，无联网上报能力。</li>
+  <li>随包内置的 16 个 Ogg/Opus 音效素材来自 Freesound 的 <strong>CC0 授权</strong>作品；其余 8 个音效由应用在本地实时合成。素材来源记录见项目 <code>audio/manifest.json</code> 与 <code>sources/</code>。</li>
+  <li>CC0 授权不要求署名，我们仍保留来源记录以便追溯。</li>
+</ul>
+
+<h2>8. 儿童隐私</h2>
+<p>夕晓不面向 13 岁以下儿童，也不会有意收集任何人的个人信息。若你发现儿童使用本应用并产生了数据，可通过系统「清除数据」删除。</p>
+
+<h2>9. 首次启动的隐私确认</h2>
+<p>为满足应用商店要求，首次启动本应用时会显示隐私政策确认界面，用户需明确选择「同意并继续」或「拒绝并退出」。选择拒绝将退出应用，且不会申请麦克风与通知权限；选择同意后才会进入应用并申请必要权限，之后不再重复询问，除非用户清除应用数据。</p>
+
+<h2>10. 政策更新</h2>
+<p>本政策可能随版本更新调整。应用内「隐私说明」页与本页面 URL 指向的内容逐节对应、同步更新；应用内页面与本页面即为同一份政策的两种呈现形式。重大变更会在版本更新说明中提示。</p>
+
+<h2>11. 联系我们</h2>
+<p>如你对本隐私政策有任何疑问、意见或投诉，可通过以下方式联系：</p>
+<ul>
+  <li>邮箱：7913563@qq.com</li>
+  <li>其他：QQ 7913563</li>
+</ul>
+<p>我们会在收到反馈后尽快回复。</p>
+
+<h2>12. 医疗声明</h2>
+<p>睡眠记录基于计时与声音能量的粗略推断，不是医疗监测数据；日报、周报与建议不替代专业医疗意见。</p>
+
+<footer>
+  夕晓 v1.3.4 · 生效日期 2026-12-01 · 应用内「隐私说明」页与本页内容一致
+</footer>
+
+</div>
+</body>
+</html>
